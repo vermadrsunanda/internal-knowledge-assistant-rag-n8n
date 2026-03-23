@@ -1,0 +1,16 @@
+Employee Onboarding Process
+
+Step 1: Offer letter acceptance
+Step 2: Document verification
+Step 3: IT system access creation
+Step 4: Orientation session
+Step 5: Department allocation
+
+Timeline:
+The onboarding process must be completed within 5 working days.
+
+IT Access:
+Employees receive email credentials and system login within 24 hours.
+
+Support:
+Contact IT support for login issues.
